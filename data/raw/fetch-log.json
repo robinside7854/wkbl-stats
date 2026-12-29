@@ -1,7 +1,7 @@
 {
-  "started": "2026-12-28T23:56:49.447Z",
-  "finished": "2026-12-28T23:57:15.187Z",
-  "requests": 18,
+  "started": "2026-12-29T21:31:30.266Z",
+  "finished": "2026-12-29T21:33:41.627Z",
+  "requests": 84,
   "targets": [
     "047",
     "046"
@@ -12,8 +12,8 @@
       "months": 5,
       "games": 105,
       "played": 50,
-      "boxFetched": 4,
-      "boxSkipped": 46,
+      "boxFetched": 2,
+      "boxSkipped": 48,
       "failures": []
     },
     {
@@ -27,7 +27,7 @@
     }
   ],
   "profiles": {
-    "fetched": 0,
+    "fetched": 68,
     "missing": [],
     "failures": []
   }
